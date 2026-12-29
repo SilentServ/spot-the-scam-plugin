@@ -1,0 +1,11 @@
+{
+  "name": "spot-the-scam",
+  "displayName": "Spot the Scam",
+  "version": "1.0.0",
+  "description": "Checks if a text, email or link looks like a scam, and walks you through what to do if you already clicked or paid. Free, no account.",
+  "author": { "name": "SilentServ", "url": "https://silentserv.com" },
+  "homepage": "https://spotthescam.ai",
+  "privacyPolicyUrl": "https://silentserv.com/privacy",
+  "license": "MIT",
+  "keywords": ["scam", "phishing", "fraud", "safety", "family"]
+}

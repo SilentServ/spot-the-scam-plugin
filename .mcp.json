@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spot-the-scam": {
+      "type": "http",
+      "url": "https://api.silentserv.dev/spot/mcp"
+    }
+  }
+}
